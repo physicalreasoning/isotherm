@@ -398,3 +398,6 @@ scored_at,city,event,day,model_hash,status
 2026-12-06T21:04:40.271204+00:00,NY,,,,error: <urlopen error [Errno 101] Network is unreachable>
 2026-12-06T21:04:40.271204+00:00,MIA,,,,error: <urlopen error [Errno 101] Network is unreachable>
 2026-12-06T21:04:40.271204+00:00,PHIL,,,,error: <urlopen error [Errno 101] Network is unreachable>
+2026-12-06T21:58:14.093189+00:00,NY,KXHIGHNY-26DEC07,2026-12-07,b200c51ce4ee,scored
+2026-12-06T21:58:14.093189+00:00,MIA,KXHIGHMIA-26DEC07,2026-12-07,b200c51ce4ee,scored
+2026-12-06T21:58:14.093189+00:00,PHIL,KXHIGHPHIL-26DEC07,2026-12-07,b200c51ce4ee,scored
