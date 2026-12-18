@@ -6,23 +6,23 @@ Frozen strategy from FINDINGS §9, scored live at 16:00 local the day before. Pa
 
 | | |
 |---|---|
-| Settled ladders | 462 |
-| Log score gain vs market | -0.0043 [-0.0218, +0.0122] |
-| Paper PnL | $-211 over 1027 trades |
-| Hit rate | 82.5% |
+| Settled ladders | 468 |
+| Log score gain vs market | -0.0046 [-0.0222, +0.0116] |
+| Paper PnL | $-239 over 1035 trades |
+| Hit rate | 82.4% |
 
 | Month | PnL |
 |---|---:|
 | 2026-10 | $378 |
 | 2026-11 | $-287 |
-| 2026-12 | $-302 |
+| 2026-12 | $-330 |
 
 | Settlement source | PnL |
 |---|---:|
-| twc | $-211 |
+| twc | $-239 |
 
 | Window | Settled days | Log score gain vs market [95% CI] |
 |---|---:|---|
-| 2026-11-17 to 2026-12-16 | 30 | -0.0219 [-0.0530, +0.0021] |
-| 2026-10-18 to 2026-11-16 | 29 | +0.0133 [-0.0124, +0.0349] |
-| 2026-09-18 to 2026-10-17 | 11 | -0.0047 [-0.0672, +0.0360] |
+| 2026-11-18 to 2026-12-17 | 30 | -0.0237 [-0.0539, +0.0007] |
+| 2026-10-19 to 2026-11-17 | 29 | +0.0118 [-0.0086, +0.0342] |
+| 2026-09-19 to 2026-10-18 | 12 | +0.0023 [-0.0544, +0.0416] |
